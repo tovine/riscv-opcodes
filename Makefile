@@ -39,8 +39,8 @@ inst.rs:
 clean:
 	rm -f inst* priv-instr-table.tex encoding.out.h
 
-all-instr-table.tex: $(ALL_OPCODES) parse_opcodes
-	./parse_opcodes -alltex $(ALL_OPCODES) > $@
+all-instr-table.tex: $(ALL_OPCODES) parse.py
+	./parse.py -alltex $(ALL_OPCODES) > $@
 
 .PHONY : install
 install: everything
